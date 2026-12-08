@@ -260,8 +260,8 @@ footer .dol{border-top:1px solid #213a59;margin-top:36px;padding-top:18px;font-s
 .galeria .duze{background:var(--tlo);height:440px;display:flex;align-items:center;justify-content:center;padding:30px;border:1px solid var(--linia)}
 .galeria .duze img{max-height:380px;max-width:100%;width:auto;height:auto;object-fit:contain}
 .galeria .male{display:flex;gap:10px;margin-top:10px}
-.galeria .male div{width:76px;height:76px;background:var(--tlo);border:1px solid var(--linia);display:flex;align-items:center;justify-content:center;padding:6px}
-.galeria .male div.on{border-color:var(--niebieski)}
+.galeria .male div,.galeria .male button{width:76px;height:76px;background:var(--tlo);border:1px solid var(--linia);display:flex;align-items:center;justify-content:center;padding:6px}
+.galeria .male div.on,.galeria .male button.on{border-color:var(--niebieski)}
 .galeria .male img{max-height:62px;width:auto}
 .prod-info h1{font-size:27px;line-height:1.25;color:var(--granat-ciemny);margin:8px 0 10px}
 .metki{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:14px}
@@ -407,3 +407,14 @@ header .mega .w{display:grid;grid-template-columns:1fr 280px;gap:34px;height:aut
 .omnibus{font-size:12.5px;color:var(--szary)}
 .do-kiedy{font-size:12.5px;color:var(--granat-ciemny);font-weight:600;margin:4px 0 8px}
 @media (max-width:900px){.siatka-promo{grid-template-columns:1fr 1fr}}
+
+/* zdjęcia produktów Tork (podczat #8): białe tło zdjęcia znika na jasnym tle kart */
+img.zdj{mix-blend-mode:multiply}
+.produkty-hero img.zdj{filter:none}
+.galeria .male button{cursor:pointer;font:inherit}
+.galeria .male button:hover{border-color:#b9cde3}
+.prod .foto .bez{width:100%;height:100%;background:#e3e8ee;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;padding:14px;text-align:center;color:#3d4a5a}
+.prod .foto .bez b{font-size:13px;line-height:1.35;font-weight:600}
+.prod .foto .bez small{font-size:11.5px;color:#6b7888}
+.tabela-par td.mini{width:64px;padding:6px 8px;vertical-align:middle}
+.tabela-par td.mini img{width:48px;height:48px;display:block}
