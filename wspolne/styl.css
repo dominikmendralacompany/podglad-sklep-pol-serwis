@@ -350,3 +350,60 @@ footer .dol{border-top:1px solid #213a59;margin-top:36px;padding-top:18px;font-s
 @keyframes kar-przesun{from{transform:translateX(0)}to{transform:translateX(-50%)}}
 @media (max-width:767px){.kar{--kar-karta:72vw;--kar-odstep:12px}.kar .karta .foto{height:170px}.kar .karta .foto img{max-height:135px}}
 .lista-kat span,.lista-kat small{white-space:nowrap}
+
+/* ===== rozwijane menu Produkty (wszystkie kategorie) i menu na telefonie ===== */
+nav.menu a{display:inline-flex;align-items:center;gap:4px}
+.strz-dol{width:14px;height:14px;fill:none;stroke:currentColor;stroke-width:2;transition:transform .2s}
+header.mega-otw .menu-produkty{color:var(--niebieski)}
+header.mega-otw .strz-dol{transform:rotate(180deg)}
+.menu-promo{font-weight:700;color:var(--niebieski)!important}
+.mega{position:absolute;left:0;right:0;top:100%;background:#fff;border-top:1px solid var(--linia);border-bottom:3px solid var(--niebieski);box-shadow:0 18px 30px rgba(0,19,42,.12);display:none}
+header.mega-otw .mega{display:block}
+header .mega .w{display:grid;grid-template-columns:1fr 280px;gap:34px;height:auto;align-items:start;padding-top:26px;padding-bottom:28px}
+.mega-kol{display:grid;grid-template-columns:repeat(3,1fr);gap:24px 28px}
+.mega-gl{display:flex;align-items:center;gap:12px;text-decoration:none;color:var(--granat-ciemny);padding-bottom:8px;border-bottom:1px solid var(--linia)}
+.mega-gl b{display:block;font-size:15.5px}
+.mega-gl small{color:var(--niebieski);font-size:12.5px;font-weight:600}
+.mega-gl:hover b{color:var(--niebieski)}
+.mega-ik{flex:none;width:52px;height:52px;background:var(--tlo);display:flex;align-items:center;justify-content:center}
+.mega-ik img{max-width:44px;max-height:44px;width:auto;height:auto}
+.mega-grupa ul{list-style:none;margin:8px 0 0;padding:0}
+.mega-grupa li a{display:flex;justify-content:space-between;gap:10px;padding:5px 0;font-size:14px;color:var(--granat-ciemny);text-decoration:none}
+.mega-grupa li a small{color:var(--szary)}
+.mega-grupa li a:hover{color:var(--niebieski)}
+.mega-bok{display:flex;flex-direction:column;gap:10px}
+.mega-promo{display:block;background:var(--granat);color:#fff;text-decoration:none;padding:16px 18px}
+.mega-promo b{display:block;font-size:16px;margin:8px 0 4px}
+.mega-promo small{color:#cfe2f5}
+.mega-link{display:block;border:1px solid var(--linia);padding:12px 16px;text-decoration:none;color:var(--granat-ciemny)}
+.mega-link b{display:block;font-size:14.5px}
+.mega-link small{color:var(--szary);font-size:12.5px}
+.mega-link:hover{border-color:var(--niebieski)}
+.metka-promo{display:inline-block;background:var(--niebieski);color:#fff;font-size:11.5px;font-weight:700;letter-spacing:.4px;text-transform:uppercase;padding:3px 8px;border-radius:2px}
+.menu-tel{display:none}
+@media (max-width:1100px){header .mega .w{grid-template-columns:1fr}.mega-bok{flex-direction:row;flex-wrap:wrap}.mega-bok>a{flex:1 1 220px}}
+@media (max-width:980px){
+  .mega{display:none!important}
+  .menu-tel{position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:3px solid var(--niebieski);box-shadow:0 18px 30px rgba(0,19,42,.15);max-height:calc(100vh - 90px);overflow:auto;padding:10px 20px 18px}
+  header.tel-otw .menu-tel{display:block}
+  .menu-tel a,.menu-tel summary{display:flex;justify-content:space-between;align-items:center;padding:12px 0;border-bottom:1px solid var(--linia);color:var(--granat-ciemny);text-decoration:none;font-weight:600;font-size:15.5px;cursor:pointer;list-style:none}
+  .menu-tel summary::-webkit-details-marker{display:none}
+  .menu-tel summary::after{content:"+";font-size:20px;color:var(--niebieski);margin-left:10px}
+  .menu-tel details[open] summary::after{content:"\2212"}
+  .menu-tel small{color:var(--szary);font-weight:400;margin-left:auto;padding-left:10px}
+  .menu-tel details a{font-weight:400;padding-left:14px;font-size:14.5px}
+  .menu-tel .mt-promo{justify-content:flex-start;gap:10px;color:var(--niebieski)}
+  .mt-reszta{display:grid;grid-template-columns:1fr 1fr;gap:0 16px;margin-top:6px}
+  .mt-reszta a{font-weight:400;font-size:14.5px}
+}
+
+/* ===== strona Promocje ===== */
+.siatka-promo{grid-template-columns:repeat(3,1fr)}
+.prod-promo .rabat{position:absolute;left:10px;top:10px;background:var(--granat);color:#fff;font-weight:700;font-size:13px;padding:4px 8px}
+.prod-promo .rabat .brak{background:none;color:#fff;padding:0}
+.ceny-promo{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap;margin:8px 0 4px}
+.ceny-promo .nowa{font-size:17px;font-weight:700;color:var(--niebieski)}
+.ceny-promo s{color:var(--szary);font-size:13.5px}
+.omnibus{font-size:12.5px;color:var(--szary)}
+.do-kiedy{font-size:12.5px;color:var(--granat-ciemny);font-weight:600;margin:4px 0 8px}
+@media (max-width:900px){.siatka-promo{grid-template-columns:1fr 1fr}}

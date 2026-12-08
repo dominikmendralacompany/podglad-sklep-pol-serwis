@@ -21,7 +21,8 @@
 <header><div class="w">
   <a class="logo" href=""><img src="img/pol-serwis-logo-srodki-czystosci.png" alt="POL-SERWIS - środki czystości" width="160" height="44"></a>
   <nav class="menu">
-    <a href="#produkty">Produkty</a>
+    <a href="#produkty" class="menu-produkty" aria-haspopup="true" aria-expanded="false" aria-controls="mega">Produkty <svg class="strz-dol" viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></svg></a>
+    <a href="../promocje-v1/" class="menu-promo">Promocje</a>
     <a href="#dobor">Dobierz wkład</a>
     <a href="#szybkie">Zamów po numerze</a>
     <a href="../onas-v1/">O nas</a>
@@ -38,9 +39,34 @@
       </div></div>
     <svg viewBox="0 0 24 24"><path d="M6 7h12l-1 13H7z"/><path d="M9 7a3 3 0 0 1 6 0"/></svg>
   </div>
-  <button class="burger" aria-label="Menu"><svg viewBox="0 0 24 24" width="26" height="26" stroke="#00132A" fill="none" stroke-width="2"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+  <button class="burger" aria-label="Menu" aria-expanded="false" aria-controls="menuTel"><svg viewBox="0 0 24 24" width="26" height="26" stroke="#00132A" fill="none" stroke-width="2"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
 </div>
 <div class="szukaj-pasek"><div class="w"><div class="szukaj-gl"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="6"/><path d="M20 20l-4.5-4.5"/></svg><input id="szukajNr" type="search" placeholder="Numer artykułu, kod EAN albo nazwa - np. 552000 albo ręczniki H2" autocomplete="off" aria-label="Szukaj produktu"><div class="szukaj-wyn" id="szukajWyn"></div></div></div></div>
+<div class="mega" id="mega" aria-label="Kategorie produktów"><div class="w">
+  <div class="mega-kol"><div class="mega-grupa">
+    <a class="mega-gl" href="#"><span class="mega-ik"><img src="img/dozownik-recznikow-h2-552000.png" alt="" width="44" height="44" loading="lazy"></span><span><b>Dozowniki Tork</b><small>136 produktów</small></span></a>
+    <ul><li><a href="../kategoria-v1/">Dozowniki na ręczniki papierowe <small>45</small></a></li><li><a href="#">Dozowniki do papieru toaletowego <small>24</small></a></li><li><a href="#">Dozowniki do mydła <small>23</small></a></li><li><a href="#">Inne dozowniki: serwetki, czyściwa, odświeżacze <small>61</small></a></li></ul></div><div class="mega-grupa">
+    <a class="mega-gl" href="#"><span class="mega-ik"><img src="img/recznik-wklad-100297.png" alt="" width="44" height="44" loading="lazy"></span><span><b>Ręczniki papierowe Tork</b><small>47 produktów</small></span></a>
+    <ul><li><a href="#">Ręczniki składane ZZ <small>5</small></a></li></ul></div><div class="mega-grupa">
+    <a class="mega-gl" href="#"><span class="mega-ik"><img src="img/dozownik-papieru-t6-557500.png" alt="" width="44" height="44" loading="lazy"></span><span><b>Papier toaletowy Tork</b><small>35 produktów</small></span></a>
+    <ul><li><a href="#">Papier toaletowy Jumbo <small>11</small></a></li></ul></div><div class="mega-grupa">
+    <a class="mega-gl" href="#"><span class="mega-ik"><img src="img/mydlo-wklad-424501.png" alt="" width="44" height="44" loading="lazy"></span><span><b>Mydło Tork</b><small>58 produktów</small></span></a>
+    </div><div class="mega-grupa">
+    <a class="mega-gl" href="#"><span class="mega-ik"><img src="img/wklad-290068.png" alt="" width="44" height="44" loading="lazy"></span><span><b>Czyściwa Tork</b><small>105 produktów</small></span></a>
+    </div><div class="mega-grupa">
+    <a class="mega-gl" href="#"><span class="mega-ik"><img src="img/wklad-472242.png" alt="" width="44" height="44" loading="lazy"></span><span><b>Inne produkty Tork</b><small>141 produktów</small></span></a>
+    </div></div>
+  <div class="mega-bok">
+    <a class="mega-promo" href="../promocje-v1/"><span class="metka-promo">Promocje</span><b>Produkty Tork w niższej cenie</b><small>Zobacz aktualne promocje &rarr;</small></a>
+    <a class="mega-link" href="#dobor"><b>Dobierz wkład do dozownika</b><small>wpisz numer dozownika, pokażemy pasujące wkłady</small></a>
+    <a class="mega-link" href="#szybkie"><b>Zamów po numerze artykułu</b><small>wklej numery, np. 552000, 100297</small></a>
+  </div>
+</div></div>
+<div class="menu-tel" id="menuTel">
+  <a class="mt-promo" href="../promocje-v1/"><span class="metka-promo">Promocje</span> Produkty Tork w niższej cenie</a>
+  <details><summary>Dozowniki Tork <small>136</small></summary><a href="#">Wszystkie: Dozowniki Tork</a><a href="../kategoria-v1/">Dozowniki na ręczniki papierowe <small>45</small></a><a href="#">Dozowniki do papieru toaletowego <small>24</small></a><a href="#">Dozowniki do mydła <small>23</small></a><a href="#">Inne dozowniki: serwetki, czyściwa, odświeżacze <small>61</small></a></details><details><summary>Ręczniki papierowe Tork <small>47</small></summary><a href="#">Wszystkie: Ręczniki papierowe Tork</a><a href="#">Ręczniki składane ZZ <small>5</small></a></details><details><summary>Papier toaletowy Tork <small>35</small></summary><a href="#">Wszystkie: Papier toaletowy Tork</a><a href="#">Papier toaletowy Jumbo <small>11</small></a></details><a class="mt-kat" href="#">Mydło Tork <small>58</small></a><a class="mt-kat" href="#">Czyściwa Tork <small>105</small></a><a class="mt-kat" href="#">Inne produkty Tork <small>141</small></a>
+  <div class="mt-reszta"><a href="#dobor">Dobierz wkład</a><a href="#szybkie">Zamów po numerze</a><a href="../onas-v1/">O nas</a><a href="../kontakt-v1/">Kontakt</a></div>
+</div>
 </header>
 <!--/NAGLOWEK-->
 
@@ -145,7 +171,7 @@
   <div class="kol">
     <div><img src="img/pol-serwis-logo-srodki-czystosci.png" alt="POL-SERWIS - środki czystości" width="160" height="44" style="background:#fff;padding:6px 10px;border-radius:3px;margin-bottom:14px"><div>POL-SERWIS s.c.<br><span class="brak">[adres sklepu - od Piotra]</span><br>Szczecin<br>tel. 881 770 474<br><span class="brak">[e-mail sklepu - od Piotra]</span></div></div>
     <div><h4>Produkty</h4><a href="../kategoria-v1/">Dozowniki na ręczniki</a><a href="#">Dozowniki Tork</a><a href="#">Ręczniki papierowe Tork</a><a href="#">Papier toaletowy Tork</a><a href="#">Mydło Tork</a><a href="#">Czyściwa Tork</a><a href="#">Inne produkty Tork</a></div>
-    <div><h4>Zakupy</h4><a href="#dobor">Dobierz wkład</a><a href="#szybkie">Zamów po numerze</a><a href="#">Dostawa i płatności</a><a href="#">Zwroty i reklamacje</a></div>
+    <div><h4>Zakupy</h4><a href="../promocje-v1/">Promocje</a><a href="#dobor">Dobierz wkład</a><a href="#szybkie">Zamów po numerze</a><a href="#">Dostawa i płatności</a><a href="#">Zwroty i reklamacje</a></div>
     <div><h4>Firma</h4><a href="../onas-v1/">O nas</a><a href="../kontakt-v1/">Kontakt</a><a href="#">Regulamin</a><a href="#">Polityka prywatności</a></div>
   </div>
   <div class="dol"><span>&copy; 2026 POL-SERWIS s.c. Tork jest znakiem towarowym firmy Essity.</span><span>Projekt i wykonanie: Dominik Mendrala Company</span></div>

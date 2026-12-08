@@ -31,3 +31,18 @@
     document.querySelectorAll('.przelacznik button').forEach(function(x){x.classList.remove('on')});b.classList.add('on');
     var c=b.getAttribute('data-c');document.querySelectorAll('.typ-ceny').forEach(function(s){s.textContent=c})})});
 })();
+/* rozwijane menu Produkty (komputer: najechanie, dotyk: kliknięcie) i menu na telefonie (burger) */
+(function(){
+  var h=document.querySelector('header'),p=document.querySelector('.menu-produkty'),m=document.getElementById('mega'),b=document.querySelector('.burger');
+  if(!h)return;var t;
+  function otw(){clearTimeout(t);h.classList.add('mega-otw');if(p)p.setAttribute('aria-expanded','true')}
+  function zam(){t=setTimeout(function(){h.classList.remove('mega-otw');if(p)p.setAttribute('aria-expanded','false')},180)}
+  if(p&&m){
+    [p,m].forEach(function(el){el.addEventListener('mouseenter',otw);el.addEventListener('mouseleave',zam)});
+    p.addEventListener('click',function(e){if(window.matchMedia('(hover: none)').matches){e.preventDefault();h.classList.contains('mega-otw')?zam():otw()}});
+    p.addEventListener('focus',otw);
+    m.addEventListener('focusout',function(e){if(!m.contains(e.relatedTarget))zam()});
+    document.addEventListener('keydown',function(e){if(e.key==='Escape'){h.classList.remove('mega-otw','tel-otw')}});
+  }
+  if(b)b.addEventListener('click',function(){var o=h.classList.toggle('tel-otw');b.setAttribute('aria-expanded',o?'true':'false')});
+})();
