@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Makieta - strona główna POL-SERWIS (v1, 8.12.2026)</title>
+<link rel="stylesheet" href="../wspolne/styl.css">
+</head>
+<body>
+
+<!--NAGLOWEK-->
+<div class="notka">MAKIETA do akceptacji (v1, 8.12.2026) - ceny, dostawa i dane kontaktowe na żółto czekają na Piotra; nic tu nie jest jeszcze na sklepie.</div>
+<div class="zalety"><div class="w">
+  <span><svg viewBox="0 0 24 24"><path d="M3 7h18M3 12h18M3 17h12"/></svg><b>499 produktów Tork</b> w jednym sklepie</span>
+  <span><svg viewBox="0 0 24 24"><path d="M6 3h9l3 3v15H6z"/><path d="M9 11h6M9 15h6"/></svg>Faktura VAT na firmę</span>
+  <span class="ukryj-tel"><svg viewBox="0 0 24 24"><path d="M3 12h4l3 7 4-14 3 7h4"/></svg>Ceny netto i brutto</span>
+  <span class="ukryj-tel"><svg viewBox="0 0 24 24"><rect x="2" y="7" width="13" height="10"/><path d="M15 10h4l3 3v4h-7"/><circle cx="6" cy="18" r="2"/><circle cx="18" cy="18" r="2"/></svg>Dostawa: <span class="brak">[koszt i próg darmowej - od Piotra]</span></span>
+  <span><svg viewBox="0 0 24 24"><path d="M5 4h4l2 5-3 2a11 11 0 0 0 5 5l2-3 5 2v4a2 2 0 0 1-2 2A17 17 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>Zamówienia: <b>881 770 474</b></span>
+</div></div>
+<header><div class="w">
+  <a class="logo" href=""><img src="img/pol-serwis-logo-srodki-czystosci.png" alt="POL-SERWIS - środki czystości" width="160" height="44"></a>
+  <nav class="menu">
+    <a href="#produkty">Produkty</a>
+    <a href="#dobor">Dobierz wkład</a>
+    <a href="#szybkie">Zamów po numerze</a>
+    <a href="../onas-v1/">O nas</a>
+    <a href="../kontakt-v1/">Kontakt</a>
+  </nav>
+  <div class="ikony">
+    <div class="przelacznik tylko-pc" title="Pokaż ceny"><button class="on" data-c="netto">netto</button><button data-c="brutto">brutto</button></div>
+    <button class="lupa" aria-label="Szukaj produktu"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="6"/><path d="M20 20l-4.5-4.5"/></svg></button>
+    <div class="konto"><button aria-label="Moje konto"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6"/></svg></button>
+      <div class="konto-menu"><b>Moje konto</b> <small style="color:var(--szary)">- widok po zalogowaniu (przykład)</small>
+        <div class="ost"><div><span>Ostatnie zamówienie</span><span class="brak">[przykład]</span></div><div><span>552000 dozownik Tork H2</span><span>2 szt.</span></div><div><span>100297 ręczniki Tork H2</span><span>10 szt.</span></div></div>
+        <button class="btn btn-n btn-maly" data-ponow>Zamów ponownie</button>
+        <a href="#">Wszystkie zamówienia i faktury</a><a href="#">Dane firmy i adresy dostawy</a>
+      </div></div>
+    <svg viewBox="0 0 24 24"><path d="M6 7h12l-1 13H7z"/><path d="M9 7a3 3 0 0 1 6 0"/></svg>
+  </div>
+  <button class="burger" aria-label="Menu"><svg viewBox="0 0 24 24" width="26" height="26" stroke="#00132A" fill="none" stroke-width="2"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+</div>
+<div class="szukaj-pasek"><div class="w"><div class="szukaj-gl"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="6"/><path d="M20 20l-4.5-4.5"/></svg><input id="szukajNr" type="search" placeholder="Numer artykułu, kod EAN albo nazwa - np. 552000 albo ręczniki H2" autocomplete="off" aria-label="Szukaj produktu"><div class="szukaj-wyn" id="szukajWyn"></div></div></div></div>
+</header>
+<!--/NAGLOWEK-->
+
+<!-- baner -->
+<div class="hero"><div class="uklad">
+  <div class="lewa">
+    <span class="znacznik"><svg viewBox="0 0 24 24"><path d="M12 3l2.6 5.6 6 .7-4.5 4.1 1.2 6L12 16.5 6.7 19.4l1.2-6L3.4 9.3l6-.7z"/></svg>Cały katalog Tork - 499 produktów</span>
+    <h1>Produkty Tork dla firm</h1>
+    <p class="pod">Dozowniki, ręczniki papierowe, papier toaletowy, mydło i czyściwa</p>
+    <p>Sklep POL-SERWIS ze Szczecina. Przy każdym dozowniku widzisz pasujące wkłady, a stałe zamówienie złożysz, wpisując same numery artykułów. Kupują u nas firmy i osoby prywatne.</p>
+    <div class="przyciski">
+      <a class="btn btn-n" href="#produkty">Zobacz produkty <span aria-hidden="true">&rarr;</span></a>
+      <a class="btn btn-o" href="#dobor">Dobierz wkład do dozownika</a>
+    </div>
+    <div class="tel"><svg viewBox="0 0 24 24"><path d="M5 4h4l2 5-3 2a11 11 0 0 0 5 5l2-3 5 2v4a2 2 0 0 1-2 2A17 17 0 0 1 3 6a2 2 0 0 1 2-2"/></svg><span>Zadzwoń: <b>881 770 474</b><br><span class="brak">[godziny pracy biura - od Piotra]</span></span></div>
+  </div>
+  <div class="prawa">
+    <div class="produkty-hero">
+      <img class="a" src="img/dozownik-recznikow-h2-552000.png" alt="Dozownik ręczników Tork Xpress H2 552000" width="300" height="440">
+      <img class="b" src="img/dozownik-mydla-s4-561600.png" alt="Bezdotykowy dozownik mydła Tork S4 561600" width="260" height="440">
+      <img class="c" src="img/recznik-wklad-100297.png" alt="Ręczniki Tork H2 100297" width="200" height="440">
+      <img class="d" src="img/dozownik-papieru-t8-680000.png" alt="Dozownik papieru toaletowego Tork SmartOne T8 680000" width="220" height="440">
+    </div>
+    <span class="podpis-foto">docelowo: zdjęcie z magazynu POL-SERWIS</span>
+  </div>
+</div></div>
+
+<!-- kafelki -->
+<div class="kafle"><div class="w"><div class="siatka">
+  <a class="kafel" href="../kategoria-v1/"><div><b>Dozowniki</b><small>136 produktów</small></div><svg viewBox="0 0 24 24"><rect x="5" y="3" width="14" height="14" rx="2"/><path d="M8 17v4h8v-4M9 8h6"/></svg></a>
+  <a class="kafel" href="#"><div><b>Ręczniki papierowe</b><small>47 produktów</small></div><svg viewBox="0 0 24 24"><path d="M4 6h16v5H4zM6 11v9h12v-9"/><path d="M9 15h6"/></svg></a>
+  <a class="kafel" href="#"><div><b>Papier toaletowy</b><small>35 produktów</small></div><svg viewBox="0 0 24 24"><ellipse cx="8" cy="9" rx="4" ry="5"/><path d="M8 4h9a4 5 0 0 1 0 10H8"/><path d="M12 14v6h5v-6"/></svg></a>
+  <a class="kafel" href="#"><div><b>Mydło</b><small>58 produktów</small></div><svg viewBox="0 0 24 24"><path d="M9 3h6v4H9zM12 7v3"/><path d="M7 10h10v11H7z"/></svg></a>
+</div></div></div>
+
+<!-- produkty -->
+<section id="produkty"><div class="w">
+  <div class="kreska"></div>
+  <h2>Produkty Tork w sklepie</h2>
+  <p class="lead">Dozowniki wieszasz raz, a potem dokupujesz do nich wkłady: ręczniki, papier, mydło albo czyściwo. Każdy produkt ma numer artykułu Tork i symbol systemu (np. H2, T8, S4), po którym poznasz, co do czego pasuje.</p>
+  <div class="kar" id="kar-produkty"><div class="kar-okno"><div class="karty kar-tor">
+    <a class="karta" href="../kategoria-v1/"><div class="foto"><img src="img/dozownik-recznikow-h1-551000.png" alt="Dozownik ręczników w roli Tork Matic H1" width="160" height="170" loading="lazy"></div><div class="opis"><div><h3>Dozowniki Tork</h3><div class="ile">136 produktów</div><div class="co">na ręczniki, papier, mydło i inne</div></div><span class="strzalka"><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div></a>
+    <a class="karta" href="#"><div class="foto"><img src="img/recznik-wklad-100297.png" alt="Ręczniki papierowe Tork 100297" width="120" height="170" loading="lazy"></div><div class="opis"><div><h3>Ręczniki papierowe Tork</h3><div class="ile">47 produktów</div><div class="co">w roli, składane ZZ, Multifold</div></div><span class="strzalka"><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div></a>
+    <a class="karta" href="#"><div class="foto"><img src="img/dozownik-papieru-t6-557500.png" alt="Podwójny dozownik papieru toaletowego Tork T6" width="160" height="170" loading="lazy"></div><div class="opis"><div><h3>Papier toaletowy Tork</h3><div class="ile">35 produktów</div><div class="co">w tym Jumbo</div></div><span class="strzalka"><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div></a>
+    <a class="karta" href="#"><div class="foto"><img src="img/mydlo-wklad-424501.png" alt="Mydło Tork 424501" width="120" height="170" loading="lazy"></div><div class="opis"><div><h3>Mydło Tork</h3><div class="ile">58 produktów</div><div class="co">w płynie, w pianie, zestawy</div></div><span class="strzalka"><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div></a>
+    <a class="karta" href="#"><div class="foto"><img src="img/wklad-290068.png" alt="Czyściwo Tork" width="140" height="170" loading="lazy"></div><div class="opis"><div><h3>Czyściwa Tork</h3><div class="ile">105 produktów</div><div class="co">do warsztatów, produkcji i kuchni</div></div><span class="strzalka"><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div></a>
+    <a class="karta" href="#"><div class="foto"><img src="img/wklad-472242.png" alt="Inne produkty Tork" width="140" height="170" loading="lazy"></div><div class="opis"><div><h3>Inne produkty Tork</h3><div class="ile">141 produktów</div><div class="co">serwetki, odświeżacze, chusteczki</div></div><span class="strzalka"><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div></a>
+  </div></div>
+  <button type="button" class="kar-przycisk" aria-controls="kar-produkty" hidden>Zatrzymaj przesuwanie</button></div>
+</div></section>
+
+<!-- dobierz wkład -->
+<section class="dobor" id="dobor"><div class="w"><div class="uklad">
+  <div>
+    <div class="kreska"></div>
+    <h2>Dobierz wkład do dozownika</h2>
+    <p class="lead">Wpisz numer albo nazwę dozownika, który wisi u Ciebie na ścianie. Pokażemy wszystkie ręczniki, papier albo mydło, które do niego pasują.</p>
+    <div class="pole"><input id="szukaj" type="text" placeholder="np. 552000 albo H2" autocomplete="off" aria-label="Numer lub nazwa dozownika"></div>
+    <div class="podpowiedzi" id="podp"></div>
+    <div class="przyklady">Przykłady: <button data-n="552000">552000 (H2)</button><button data-n="551000">551000 (H1)</button><button data-n="561600">561600 (S4)</button><button data-n="680000">680000 (T8)</button></div>
+  </div>
+  <div class="wynik" id="wynik"><div class="pusto">Tu pojawią się pasujące wkłady.<br><small>123 dozowniki i 857 par z kart produktów Tork.</small></div></div>
+</div></div></section>
+
+<!-- szybkie zamówienie + zestawy -->
+<section id="szybkie"><div class="w"><div class="dwie">
+  <div class="szybkie">
+    <div class="kreska"></div>
+    <h2>Zamów po numerze artykułu</h2>
+    <p class="lead">Dla firm, które co miesiąc kupują to samo. Wpisz numer i ilość, każdy w osobnej linii, a produkty trafią do koszyka.</p>
+    <textarea id="numery" aria-label="Numery artykułów i ilości">552000 x 2
+100297 x 10
+561600 x 1</textarea>
+    <div style="margin-top:12px;display:flex;gap:10px;flex-wrap:wrap"><button class="btn btn-n" id="sprawdz">Sprawdź i dodaj do koszyka</button></div>
+    <div class="lista" id="lista"></div>
+  </div>
+  <div>
+    <div class="kreska"></div>
+    <h2>Zestawy startowe</h2>
+    <p class="lead">Dozownik razem z pierwszym zapasem wkładów, który do niego pasuje.</p>
+    <div class="zestaw"><div class="fotki"><img src="img/dozownik-recznikow-h2-552000.png" alt="" width="60" height="88"><img src="img/recznik-wklad-100297.png" alt="" width="40" height="88"></div><div><b><a href="../produkt-v1/" style="text-decoration:none">Ręczniki Multifold H2</a></b><small>dozownik 552000 + ręczniki 100297</small><div class="cena"><span class="brak">[cena z pliku Tork]</span></div></div></div>
+    <div class="zestaw"><div class="fotki"><img src="img/dozownik-mydla-s4-561600.png" alt="" width="60" height="88"><img src="img/mydlo-wklad-424501.png" alt="" width="40" height="88"></div><div><b>Mydło bezdotykowe S4</b><small>dozownik 561600 + pasujące mydło S4</small><div class="cena"><span class="brak">[cena z pliku Tork]</span></div></div></div>
+    <div class="zestaw"><div class="fotki"><img src="img/dozownik-papieru-t8-680000.png" alt="" width="70" height="88"></div><div><b>Papier toaletowy SmartOne T8</b><small>dozownik 680000 + papier T8</small><div class="cena"><span class="brak">[cena z pliku Tork]</span></div></div></div>
+  </div>
+</div></div></section>
+
+<!-- dlaczego -->
+<section style="background:var(--tlo)"><div class="w">
+  <div class="kreska"></div>
+  <h2>Dlaczego POL-SERWIS</h2>
+  <p class="lead">Sprzedajemy produkty Tork firmom i osobom prywatnym. Zamówienia przyjmujemy w sklepie i przez telefon.</p>
+  <div class="dlaczego">
+    <div class="dl"><span class="ik"><svg viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h10"/></svg></span><div><b>Cały katalog Tork</b><small>499 produktów: dozowniki, wkłady, czyściwa i mydła w jednym koszyku.</small></div></div>
+    <div class="dl"><span class="ik"><svg viewBox="0 0 24 24"><path d="M9 12l2 2 4-4"/><circle cx="12" cy="12" r="9"/></svg></span><div><b>Pasujące wkłady przy dozowniku</b><small>Na karcie dozownika lista ręczników, papieru albo mydła, które do niego pasują.</small></div></div>
+    <div class="dl"><span class="ik"><svg viewBox="0 0 24 24"><path d="M6 3h9l3 3v15H6z"/><path d="M9 11h6M9 15h6"/></svg></span><div><b>Ceny netto i z VAT</b><small>Przełączasz u góry strony. Faktura VAT na firmę przy każdym zamówieniu.</small></div></div>
+    <div class="dl"><span class="ik"><svg viewBox="0 0 24 24"><rect x="2" y="7" width="13" height="10"/><path d="M15 10h4l3 3v4h-7"/></svg></span><div><b>Dostawa</b><small><span class="brak">[czas i koszt dostawy - od Piotra]</span></small></div></div>
+  </div>
+</div></section>
+
+<!--STOPKA-->
+<footer><div class="w">
+  <div class="kol">
+    <div><img src="img/pol-serwis-logo-srodki-czystosci.png" alt="POL-SERWIS - środki czystości" width="160" height="44" style="background:#fff;padding:6px 10px;border-radius:3px;margin-bottom:14px"><div>POL-SERWIS s.c.<br><span class="brak">[adres sklepu - od Piotra]</span><br>Szczecin<br>tel. 881 770 474<br><span class="brak">[e-mail sklepu - od Piotra]</span></div></div>
+    <div><h4>Produkty</h4><a href="../kategoria-v1/">Dozowniki na ręczniki</a><a href="#">Dozowniki Tork</a><a href="#">Ręczniki papierowe Tork</a><a href="#">Papier toaletowy Tork</a><a href="#">Mydło Tork</a><a href="#">Czyściwa Tork</a><a href="#">Inne produkty Tork</a></div>
+    <div><h4>Zakupy</h4><a href="#dobor">Dobierz wkład</a><a href="#szybkie">Zamów po numerze</a><a href="#">Dostawa i płatności</a><a href="#">Zwroty i reklamacje</a></div>
+    <div><h4>Firma</h4><a href="../onas-v1/">O nas</a><a href="../kontakt-v1/">Kontakt</a><a href="#">Regulamin</a><a href="#">Polityka prywatności</a></div>
+  </div>
+  <div class="dol"><span>&copy; 2026 POL-SERWIS s.c. Tork jest znakiem towarowym firmy Essity.</span><span>Projekt i wykonanie: Dominik Mendrala Company</span></div>
+</div></footer>
+<div class="boczne"><a href="#dobor">Dobierz wkład</a><a href="#szybkie">Zamów po numerze</a></div>
+<a class="pasek-tel" href="tel:+48881770474"><svg viewBox="0 0 24 24"><path d="M5 4h4l2 5-3 2a11 11 0 0 0 5 5l2-3 5 2v4a2 2 0 0 1-2 2A17 17 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>Zadzwoń: 881 770 474</a>
+<!--/STOPKA-->
+
+<script src="../wspolne/wszystkie-produkty.js"></script>
+<script src="dobor-wkladu-dane.js"></script>
+<script src="../wspolne/naglowek.js"></script>
+<script>
+(function(){
+  var D=window.DOBOR, wej=document.getElementById('szukaj'), podp=document.getElementById('podp'), wyn=document.getElementById('wynik');
+  function esc(s){return String(s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+  function pokaz(nr){
+    var d=D.d[nr]; if(!d){return}
+    podp.style.display='none'; wej.value=nr;
+    var w=D.p[nr]||[], h='<div class="naglowek"><b>'+esc(d[0])+'</b><br><small>numer '+esc(nr)+' - system '+esc(d[1])+' - pasuje '+w.length+' wkładów</small></div><table><tr><th>Numer</th><th>Wkład</th><th>System</th><th></th></tr>';
+    w.forEach(function(n){var x=D.w[n]||['?','']; h+='<tr><td class="nr">'+esc(n)+'</td><td>'+esc(x[0])+'</td><td>'+esc(x[1])+'</td><td><button class="mini">Do koszyka</button></td></tr>'});
+    wyn.innerHTML=h+'</table>';
+  }
+  wej.addEventListener('input',function(){
+    var q=wej.value.trim().toLowerCase(); if(q.length<2){podp.style.display='none';return}
+    var t=Object.keys(D.d).filter(function(n){return n.indexOf(q)===0||D.d[n][0].toLowerCase().indexOf(q)>-1||D.d[n][1].toLowerCase()===q}).slice(0,12);
+    if(D.d[q]){pokaz(q);return}
+    podp.innerHTML=t.length?t.map(function(n){return '<button data-n="'+n+'"><b>'+n+'</b> - '+esc(D.d[n][0])+'</button>'}).join(''):'<button disabled>Nie znamy takiego dozownika - zadzwoń, pomożemy</button>';
+    podp.style.display='block';
+  });
+  document.addEventListener('click',function(e){var b=e.target.closest('[data-n]'); if(b){pokaz(b.getAttribute('data-n'))}});
+
+  var nazwy={}; Object.keys(window.WSZYSTKIE||{}).forEach(function(n){nazwy[n]=window.WSZYSTKIE[n][0]}); Object.keys(D.d).forEach(function(n){nazwy[n]=D.d[n][0]}); Object.keys(D.w).forEach(function(n){nazwy[n]=D.w[n][0]});
+  document.getElementById('sprawdz').addEventListener('click',function(){
+    var l=document.getElementById('numery').value.split(/\n/), h='';
+    l.forEach(function(r){r=r.trim(); if(!r)return; var m=r.match(/^(\d{4,7})\s*(?:x|\*|;|,|\s)\s*(\d+)?/i)||r.match(/^(\d{4,7})$/);
+      if(!m){h+='<div class="blad"><span>'+esc(r)+'</span><span>nie rozumiem tej linii</span></div>';return}
+      var n=m[1], q=m[2]||1; h+= nazwy[n]?'<div><span><b>'+n+'</b> '+esc(nazwy[n])+'</span><span>'+q+' szt.</span></div>':'<div class="blad"><span><b>'+n+'</b></span><span>brak takiego numeru</span></div>'});
+    document.getElementById('lista').innerHTML=h+'<div style="border:0;color:#5B6775;font-size:13px">Sprawdzamy numery na całej liście 499 produktów. W sklepie przycisk doda je od razu do koszyka.</div>';
+  });
+})();
+</script>
+<script>
+/* karuzela produktów jak w SWEPCORE: kopia kart, przesuw w pętli, stop po najechaniu i przyciskiem */
+(function(){var k=document.getElementById('kar-produkty');if(!k)return;
+if(window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+var tor=k.querySelector('.kar-tor'),btn=k.querySelector('.kar-przycisk');
+Array.prototype.slice.call(tor.children).forEach(function(el){var c=el.cloneNode(true);c.setAttribute('aria-hidden','true');c.setAttribute('tabindex','-1');tor.appendChild(c);});
+k.classList.add('kar-ruch');btn.hidden=false;
+btn.addEventListener('click',function(){var stop=k.classList.toggle('kar-stop');btn.textContent=stop?'Wznów przesuwanie':'Zatrzymaj przesuwanie';});
+k.addEventListener('focusin',function(){k.classList.add('kar-fokus')});k.addEventListener('focusout',function(){k.classList.remove('kar-fokus')});
+})();
+</script>
+</body>
+</html>
